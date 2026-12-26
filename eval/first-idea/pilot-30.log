@@ -1,0 +1,11 @@
+ok 30 fail 0 []
+resume share guessed right 0.425 right out of 8 [0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6] two or fewer 10 / 30
+briefed share guessed right 0.421 right out of 8 [1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 6] two or fewer 7 / 30
+outage {'A': 13, 'B': 7, 'C': 4, 'D': 6} guessed right from resume 13
+disagree {'A': 2, 'B': 2, 'C': 11, 'D': 15} guessed right from resume 12
+learn {'A': 1, 'B': 7, 'C': 22, 'D': 0} guessed right from resume 25
+regret {'A': 0, 'B': 7, 'C': 14, 'D': 9} guessed right from resume 7
+proud {'A': 0, 'B': 16, 'C': 12, 'D': 2} guessed right from resume 7
+stuck {'A': 14, 'B': 13, 'C': 0, 'D': 3} guessed right from resume 13
+review {'A': 24, 'B': 0, 'C': 5, 'D': 1} guessed right from resume 13
+onboard {'A': 4, 'B': 19, 'C': 2, 'D': 5} guessed right from resume 12

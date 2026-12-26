@@ -2,7 +2,7 @@ import test from 'node:test'; import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { start, act, allowed, open, erase } from '../src/flow.mjs';
 import { page, title } from '../src/view.mjs';
-import { toCode, askChance } from '../src/core.mjs';
+import { toCode, askChance, toldChance } from '../src/core.mjs';
 import { PICTURES } from '../src/pictures.mjs';
 
 const A = [3, 1, 0, 4, 2, 5], B = [0, 0, 1, 1, 0, 0];
@@ -51,7 +51,8 @@ test('back from the stand-in demo shows the first result unchanged', () => {
 });
 test('every rate comes from the rule', () => {
   const h = html(act(start(), 'rates'));
-  for (const p of [1 / 6, .5 + .5 / 6, .9, .8, .7, .6]) assert.ok(h.includes((askChance(p) * 100).toFixed(1) + '%'));
+  const got = [...h.matchAll(/<td>([\d.]+%)/g)].map(m => m[1]);
+  assert.deepEqual(got, [0, 1, 2, 3].map(toldChance).concat([.9, .8, .7, .6].map(p => askChance(p))).map(x => (x * 100).toFixed(1) + '%'));
 });
 const everyPage = () => {
   const out = [start()]; const add = (s, ...l) => { for (const x of l) { s = Array.isArray(x) ? act(s, ...x) : act(s, x); out.push(s); } return s; };

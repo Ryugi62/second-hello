@@ -40,3 +40,5 @@ const choose = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - 
 /** Chance of matching ASK_AT or fewer when each picture is matched with probability p. */
 export const askChance = (p, n = SETS, k = ASK_AT) =>
   Array.from({ length: k + 1 }, (_, i) => choose(n, i) * p ** i * (1 - p) ** (n - i)).reduce((a, b) => a + b, 0);
+/** Chance a stand-in is asked again when they were told `told` of the pictures and guess every other one. */
+export const toldChance = told => askChance(1 / CHOICES, SETS - told, ASK_AT - told);

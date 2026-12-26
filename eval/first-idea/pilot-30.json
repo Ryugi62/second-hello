@@ -1,0 +1,1142 @@
+[
+ {
+  "i": 0,
+  "persona": {
+   "resume": "Imani Okonkwo-Reyes. Backend Engineer, Columbus, Ohio. Backend engineer with two years of experience building payment and ledger services in regulated environments. Experience: Software Engineer, Tallgrass Pay, January 2025 to present. Built an idempotent ACH payout service in Go handling 40,000 transfers daily. Reduced reconciliation mismatches 63 percent by redesigning the matching job around double-entry ledger records. Migrated webhook delivery from cron scripts to Kafka consumers with retries and dead-letter queues. Added contract tests covering three banking partner APIs. Participates in a weekly on-call rotation. Education: BS Computer Science, Ohio University, 2024. Skills: Go, Python, PostgreSQL, Kafka, Redis, Docker, Terraform, AWS, Datadog, gRPC. Projects: Pennywise, an open source command-line tool that validates NACHA files and explains formatting errors in plain English. Languages: English, conversational Spanish.",
+   "backstory": "My first month at Tallgrass, I sent the same $11.40 test payout to our office manager nineteen times. She kept the money in an envelope labeled \"Imani's education\" and bought me a cactus with it. That cactus sits beside my monitor, and I still look at it before I merge anything touching retries. I grew up above my aunt's laundromat, counting quarters on Sunday nights, which is probably why a ledger that is off by one cent bothers me more than a full outage. Last spring I chased a three-cent mismatch for two days and found a partner bank rounding half-even while we rounded half-up. Nobody had asked me to. I told my manager it took an afternoon. When I'm stuck, I walk to the bus depot and explain the bug under my breath, and one driver now asks how the database is doing. I write my commit messages on paper first because I once pushed one that just said \"please.\" I'm quieter in meetings than I want to be, so I send long follow-up messages around four, usually after eating cereal from a mug. On-call nights I sleep on the couch in jeans, convinced that being dressed makes the pager less likely to ring.",
+   "summary": "Imani is a backend engineer with two years in fintech, working mainly in Go, PostgreSQL and Kafka. They clearly explained an idempotent ACH payout service and a reconciliation redesign that cut mismatches 63 percent. Strong grasp of ledgers, retries and partner bank integrations. Limited system design exposure beyond their current team. Thoughtful, precise communicator. Recommend advancing to the technical round with the payments team."
+  },
+  "me": [
+   "B",
+   "C",
+   "C",
+   "C",
+   "B",
+   "A",
+   "A",
+   "D"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "B",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "A",
+   "B",
+   "B",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 1,
+  "persona": {
+   "resume": "Maren Okafor-Lindqvist\nFrontend Engineer, Columbus, Ohio\n\nExperience\nFrontend Engineer, Thistle & Crate (home goods retailer), 2024 to present\n- Rebuilt the product listing page in React and TypeScript, cutting largest contentful paint from 4.1s to 1.9s.\n- Led the checkout address form redesign, reducing form abandonment by 11 percent.\n- Maintains 40 shared components in Storybook, used by three teams.\n- Added Playwright coverage for cart, promotions and gift cards.\n\nJunior Web Developer, Pellgrove Shoes, 2023 to 2024\n- Built seasonal landing pages and a store locator with Vue.\n- Fixed 60 accessibility issues ahead of an external WCAG audit.\n\nSkills\nTypeScript, React, Next.js, Vue, CSS, GraphQL, Playwright, Storybook, Figma, web accessibility\n\nEducation\nBS, Information Systems, Ohio University, 2023",
+   "backstory": "I sold shoes at a mall before I ever built a website for one, and I still picture a particular customer, a man buying orthopedic sneakers with a cracked phone, whenever I pick a tap target size. My first Black Friday as a developer, I shipped a banner that covered the checkout button on small screens. It was live for nineteen minutes. I found it because my aunt texted me asking why she couldn't buy boots. I told my manager before the dashboards did, then cried in the stairwell and ate somebody's leftover pierogi.\n\nSince then I test everything on a terrible Android phone I keep in my desk drawer, wrapped in a sock. My coworkers think the sock is a joke, but the back is shattered and it cuts my fingers.\n\nI write my hardest CSS on paper first, usually on the bus, and I've missed my stop twice over grid layouts. Last spring I spent a week arguing against a carousel, lost, built it carefully, and watched it do well. I still bring that up when I'm too sure of myself. On Thursdays I repair thrifted lamps in my kitchen. Half of them flicker. My neighbor has one, and she says it's haunted, which I consider a five star review.",
+   "summary": "Maren is a frontend engineer with three years of retail e-commerce experience, strongest in React and TypeScript. They clearly explained a product listing rebuild that halved load times and a checkout form redesign that reduced abandonment. Good grasp of accessibility, component libraries and Playwright testing. Limited backend exposure. Communicates openly about mistakes and tradeoffs. Recommend advancing to the technical interview with the team."
+  },
+  "me": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "C",
+   "A",
+   "A",
+   "A"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "A",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "A",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 2,
+  "persona": {
+   "resume": "Imani Okafor-Lindqvist\nData Engineer, Minneapolis, MN\n\nSUMMARY\nData engineer with 4 years of experience building reliable healthcare pipelines.\n\nEXPERIENCE\nData Engineer, Tamarack Health Analytics, 2024-present\n- Built Airflow and dbt pipelines processing 11 million claims monthly across 14 payers.\n- Reduced nightly warehouse load from 6 hours to 95 minutes by redesigning incremental models.\n- Implemented patient matching across three hospital systems, cutting duplicate records 38%.\n\nJunior Data Engineer, Corvane Clinical Systems, 2022-2024\n- Converted HL7v2 lab feeds to FHIR resources using Python and Kafka.\n- Added data quality checks that caught unit mismatches before clinical reporting.\n\nSKILLS\nPython, SQL, Spark, Airflow, dbt, Kafka, Snowflake, AWS, Terraform, FHIR, HL7, HIPAA compliance\n\nEDUCATION\nBS Statistics, University of Minnesota Duluth, 2022",
+   "backstory": "I got into health data because of my grandmother's potassium. Two clinics recorded it in different units, and nobody noticed until my aunt, a retired bookkeeper, laid the printouts side by side on the kitchen table. I still think of her whenever I write a validation test.\n\nMy first winter at Corvane, I silently dropped nine hundred lab results because of a trailing space in a facility code. I found it at 11 p.m., called my manager from a laundromat, and expected to be fired. She asked what I'd need to replay the feed, then stayed on the line while my towels dried. I now keep that facility code on a sticky note inside my laptop case.\n\nI talk to queries when they're slow, politely at first. My teammate Raúl once unmuted me during a vendor call just as I told a join it was embarrassing both of us. The vendor laughed, then admitted their export had duplicate keys.\n\nOn Thursdays I repair accordions with a neighbor who refuses to label his parts drawers, which causes me real pain. I offered to build him a catalog. He handed me a reed and told me to listen instead. I've been slower to open dashboards since then, and quicker to phone the nurse who typed the number.",
+   "summary": "Imani is a data engineer with four years in healthcare, strong in Python, SQL, Airflow, dbt and Snowflake. They clearly explained cutting a nightly claims load from six hours to 95 minutes, and walked through a patient matching project spanning three hospital systems. Solid HL7 and FHIR knowledge, thoughtful about data quality and HIPAA. Recommend advancing to the technical round, focusing on Spark depth."
+  },
+  "me": [
+   "B",
+   "A",
+   "B",
+   "C",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "B",
+   "A",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "B",
+   "C",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 3,
+  "persona": {
+   "resume": "Imke Vossberg. Mobile Game Engineer, Rotterdam. Five years of experience building and shipping free-to-play and premium games on iOS and Android. Currently Gameplay Engineer at Lantern Eel Studio, working in Unity and C# on Tidewright, a harbour puzzle game with 2.4 million downloads. Rebuilt the save system to support offline play and cloud conflict resolution, cutting lost-progress tickets by 71 percent. Reduced cold start from 6.8 to 2.9 seconds on low-end Android devices. Previously Junior Mobile Developer at Pixelkade, where I wrote Kotlin and Swift plugins for ads, purchases and haptics, and maintained the build pipeline. Skills: Unity, C#, Kotlin, Swift, shader basics, Addressables, profiling, Fastlane, Git. BSc Computer Science, Hanze University of Applied Sciences, Groningen. Languages: Dutch, German, English.",
+   "backstory": "I test every build on the tram, because line 7 has a dead zone near the river and nothing exposes a bad save system faster. That is how I found the bug that ate my own forty-hour harbour. I sat past my stop, furious, then delighted, because I finally had a reproduction. My desk drawer holds eleven cracked Android phones, most bought from a man named Joop who sells them out of a bakery. The worst one, a swollen thing with a green line down the screen, caught our launch-week crash two days before release. I never told my producer how close that was until the party, when she laughed and then went quite pale. At Pixelkade I once shipped a purchase button that vibrated continuously for German players. I answered the reviews myself that night, in my grandmother's dialect, and one player still sends me Christmas greetings. I draw levels on the backs of receipts before I open Unity, and I lose about half of them in the wash. When I'm stuck I go down to the quay and watch the cranes, which is where Tidewright's best mechanic came from. I still haven't finished my own game. It is about a lighthouse, and it has been almost done for three years.",
+   "summary": "Imke is a mobile game engineer with five years of Unity, C#, Kotlin and Swift experience. They spoke clearly about Tidewright, explaining the offline save redesign and the startup improvements on low-end Android. Strong on profiling, native plugins and release pipelines, with lighter shader experience. Communicates trade-offs well and thinks about players first. Recommended for a technical round focused on gameplay architecture."
+  },
+  "me": [
+   "D",
+   "D",
+   "C",
+   "C",
+   "C",
+   "A",
+   "A",
+   "D"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "A",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 4,
+  "persona": {
+   "resume": "Marisol Okonkwo-Reyes, DevOps Engineer, Memphis, TN. Six years of experience building and running infrastructure for freight and warehouse software. Senior DevOps Engineer, Tallgrass Freight Systems, 2023 to present: migrated 41 services from hand-managed virtual machines to Kubernetes on AWS, cut average deployment time from 50 minutes to 9, and lead a four-person on-call rotation covering dispatch and carrier tracking. DevOps Engineer, Pallet & Pine Logistics, 2020 to 2023: wrote Terraform modules for 12 warehouse sites, built GitLab CI pipelines for handheld scanner firmware, and introduced Prometheus and Grafana monitoring. Skills: Kubernetes, Terraform, AWS, GitLab CI, Python, Bash, Kafka, PostgreSQL, Ansible. Education: BS, Information Systems, University of Memphis, 2020. Certification: Certified Kubernetes Administrator. Languages: English and Spanish.",
+   "backstory": "My first winter at Pallet & Pine, a warehouse in Tulsa kept dropping offline at 4:10 every morning. I spent nine days blaming the switch firmware, then drove out there and watched a janitor unplug our rack to charge the floor scrubber. I bought him coffee and an extension cord. I still have the photo of that outlet taped inside my notebook, because I'd written three confident pages of wrong theory beside it.\n\nI think better on paper than I admit to coworkers. Before a risky deploy I draw the whole thing in pencil at my kitchen table, usually with my grandmother's radio murmuring baseball in the background, even when I don't care who's playing.\n\nLast year I deleted a production Kafka topic during peak season. I told the dispatch floor myself, in person, and then spent the night retyping load numbers beside a dispatcher named Lorne, who sang Patsy Cline badly until sunrise. We're friends now. He calls me when his printer jams.\n\nI've turned down a management job twice, and only my sister knows about the second time. On Sundays I repair old accordions, which I can't actually play. My neighbor assumes I'm just a very slow learner, and I've never corrected him.",
+   "summary": "Marisol brings six years of DevOps experience in logistics, with strong hands-on knowledge of Kubernetes, Terraform, AWS and GitLab CI. They clearly explained leading a 41-service migration at Tallgrass Freight and reducing deployment times to nine minutes. Earlier work covered infrastructure for 12 warehouse sites and scanner firmware pipelines. Communicates well, understands operational impact, and is recommended for a technical interview."
+  },
+  "me": [
+   "C",
+   "D",
+   "C",
+   "C",
+   "B",
+   "A",
+   "C",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "C"
+  ],
+  "briefed": [
+   "A",
+   "D",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "C"
+  ]
+ },
+ {
+  "i": 5,
+  "persona": {
+   "resume": "Marisol Tanaka-Reyes, Full Stack Engineer, Tucson, Arizona. Seven years building education software for K-12 districts and community colleges. Senior Software Engineer, Fernleaf Learning, 2022 to present. Lead developer on a gradebook used by 340 schools. Rebuilt the assignment editor in React and TypeScript, cutting page load from six seconds to under two. Designed PostgreSQL schemas for standards-based grading and introduced contract tests between services. Mentor two junior engineers. Software Engineer, Quillbridge, 2019 to 2022. Built Django APIs for attendance and roster sync, integrated Clever and Canvas through LTI, and led remediation of accessibility defects to meet WCAG 2.1 AA. Skills: TypeScript, React, Node.js, Python, Django, PostgreSQL, Redis, AWS, Terraform, Playwright. Education: BS Computer Science, University of Arizona, 2019. Conversational Spanish and Japanese.",
+   "backstory": "My mother taught fourth grade for thirty years, and I still test every gradebook change by imagining her at the kitchen table at ten at night, swearing softly at a dropdown. I once shipped a rounding bug that turned a boy's 89.5 into a B. His teacher emailed support, and I asked to call her myself. She was kind about it, which was worse. The ticket number is on a sticky note inside my desk drawer.\n\nI think best while repairing accordions. I own four, and only one plays properly. During the roster sync outage of 2021 I had bellows tape stuck to my forearm on a video call with a superintendent, and nobody mentioned it until the retrospective.\n\nI don't tell coworkers that I draft difficult code reviews on paper first, because my typed ones come out colder than I mean. A junior engineer nearly quit after one of those, years ago. We talked for an hour in a parking garage, and now he sends me photos of his garden.\n\nEvery August, when schools reopen and our servers groan, I sleep badly and eat cereal for dinner. Then some teacher in Yuma posts her first assignment before sunrise, I watch the row appear in the logs, and I feel ridiculous and happy.",
+   "summary": "Marisol is a full stack engineer with seven years in education technology. She spoke clearly about rebuilding a React and TypeScript assignment editor, designing PostgreSQL schemas for grading, and integrating Canvas and Clever. Strong on accessibility and testing, with solid Django and AWS experience. She mentors two junior engineers and explains tradeoffs well. Recommend advancing to a technical interview focused on system design."
+  },
+  "me": [
+   "A",
+   "C",
+   "C",
+   "D",
+   "C",
+   "A",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "D",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 6,
+  "persona": {
+   "resume": "Ilse Marchetti-Oyelaran, Senior Security Engineer, Telecom. Eight years securing mobile core and signaling networks. Currently at Norvane Mobile, leading signaling security for a 5G standalone core serving 11 million subscribers. Built a Go-based SS7 and Diameter anomaly detector that cut fraudulent location queries by 94 percent. Designed mutual TLS and certificate rotation for 140 network functions. Previously at Halden Telecom Systems, performed firmware reviews and fuzz testing of baseband units, reporting 23 vulnerabilities fixed before release. Started as a network operations analyst at Corvid Fibre, automating router configuration audits in Python. Skills: Go, Python, C, Wireshark, Scapy, Kubernetes, PKI, SIP, GTP, threat modeling, incident response. Education: BSc Computer Engineering, University of Trieste. Certifications: OSCP, GICSP. Languages: Italian, English, conversational Yoruba. Speaker at two regional telecom security meetups.",
+   "backstory": "My first real outage was my own fault. I pushed an audit script at Corvid that locked every admin out of forty routers, then drove two hours through sleet with a console cable and a bag of clementines. I still keep that cable in my kitchen drawer, next to the corkscrew. Nobody at Norvane knows I rehearse difficult meetings aloud to my neighbour's tortoise, which I mind on Thursdays. He is unimpressed by risk matrices, and that has improved them. The fraud detector everyone praises began as an argument. A roaming manager told me the strange location queries were noise, so I printed three weeks of them and taped them along the corridor until he found the pattern himself. We get lunch now. I never told him I'd misread the first page. My father repaired payphones, and I learned to solder on his broken handsets. When he died I stopped answering calls for months, which is awkward in telecom. A colleague, Tobias, started leaving me voicemails describing his terrible sandwiches, and eventually I rang back. These days I swim in the harbour before on-call shifts, badly, wearing a wool hat. If the pager goes while I'm in the water, the lifeguard waves a red towel. It has happened twice.",
+   "summary": "Ilse is a security engineer with eight years in telecom, strongest in signaling protection and 5G core. They clearly explained building a Go anomaly detector for SS7 and Diameter traffic, and rolling out mutual TLS across 140 network functions. Solid background in firmware fuzzing and Python automation. Communicates complex risks well to non-specialists. Recommend advancing to the technical panel for senior roles."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "C",
+   "C",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "C",
+   "D",
+   "C",
+   "B",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "briefed": [
+   "B",
+   "B",
+   "C",
+   "B",
+   "B",
+   "B",
+   "A",
+   "B"
+  ]
+ },
+ {
+  "i": 7,
+  "persona": {
+   "resume": "Marta Lindqvist-Oyelaran, Senior Embedded Software Engineer, Gothenburg, Sweden. Nine years developing automotive ECU software in C and C++. Senior Engineer, Halvard Drive Systems, 2021 to present: lead developer for brake-by-wire actuator firmware on Infineon AURIX TC3xx, ISO 26262 ASIL D. Reduced worst-case control loop jitter from 180 to 35 microseconds. Introduced hardware-in-the-loop regression testing across four vehicle variants. Embedded Engineer, Norrbo Automotive, 2017 to 2021: built CAN FD and LIN drivers, UDS diagnostics, and a dual-bank bootloader deployed in 600,000 body control modules. MSc Embedded Systems, Chalmers University of Technology, 2017. Skills: C, C++14, Python, AUTOSAR Classic, FreeRTOS, CANoe, Lauterbach TRACE32, MISRA C, Polyspace, Jenkins, Git, requirements traceability, FMEA. Languages: Swedish, English, conversational Yoruba. Interests include winter orienteering and restoring vintage radios.",
+   "backstory": "The bug I'm proudest of took eleven nights and a borrowed Volvo. A body controller kept waking up and draining batteries, but only in one customer's garage. I finally sat in there with a thermos and a logic analyser until his freezer compressor kicked in and the LIN bus twitched. He made me pancakes at four in the morning. I still have the freezer's model number on a sticky note inside my wardrobe door.\n\nI don't tell colleagues that I failed my driving test three times. I was writing brake firmware before I could legally drive to the test track, and my manager covered for me by always claiming he liked driving.\n\nWhen a review gets heated, I go down to the lab and re-crimp connectors that don't need it. Once I did forty before I could admit Tomasz was right about the watchdog. I sent him the bag of connectors as an apology, and he hung it above his desk.\n\nMy father repaired radios in Ibadan, and I talk to boards the way he did, softly, in Yoruba, usually insults. An intern once asked if it was a voice interface. I said yes, and let her believe it until lunch. She runs her own team now and swears at hardware in Finnish.",
+   "summary": "Marta is a senior embedded engineer with nine years in automotive, currently leading brake-by-wire firmware on AURIX under ASIL D. She explained her jitter reduction work clearly and has solid experience with CAN FD, UDS, bootloaders and AUTOSAR Classic. She also introduced hardware-in-the-loop regression testing across four variants. Strong debugging skills and a calm communicator. Recommend proceeding to a technical panel interview."
+  },
+  "me": [
+   "D",
+   "C",
+   "C",
+   "B",
+   "C",
+   "D",
+   "A",
+   "A"
+  ],
+  "resume": [
+   "B",
+   "C",
+   "C",
+   "B",
+   "D",
+   "A",
+   "A",
+   "A"
+  ],
+  "briefed": [
+   "B",
+   "C",
+   "C",
+   "B",
+   "D",
+   "A",
+   "A",
+   "A"
+  ]
+ },
+ {
+  "i": 8,
+  "persona": {
+   "resume": "Imke Vasquez-Thorne. Senior Machine Learning Engineer, Media. Ten years building recommendation, search and content understanding systems for streaming and news. Lanternfish Streaming, Staff ML Engineer, 2021 to present: lead homepage ranking for 14 million subscribers; replaced a matrix factorization pipeline with a two-tower retrieval model, raising weekly watch hours 6 percent; cut inference cost 38 percent through distillation and caching. Harrow & Pike News, ML Engineer, 2018 to 2021: built article tagging, duplicate detection and paywall propensity models; introduced offline evaluation and shadow deployments. Corvid Audio, Data Engineer, 2016 to 2018: created podcast transcription and ad-break detection pipelines. Skills: Python, PyTorch, Spark, SQL, Ray, Airflow, Kubernetes, Feast, AWS, experiment design. Education: BSc Computational Linguistics, University of Leeds, 2016. Speaker, regional recommender systems meetup, 2023.",
+   "backstory": "The first model I shipped at Corvid cut a widow's interview in half because she paused so long the detector thought it was an ad break. The producer played it to me without saying anything. I still keep that clip on my desktop, and I run every new audio model against it before I trust a single metric.\n\nI don't tell colleagues that I watch our service on my mother's account. She likes Danish crime and gardening programmes, and when the homepage gets her wrong I hear about it on Sunday, usually while she's shelling peas. One of her complaints led me to a timezone bug that three dashboards had missed.\n\nI write my design docs by hand first, in pencil, on the backs of old choir scores. I sing alto, badly enough that I stand near the radiator. During the Harrow layoffs I stayed until midnight writing references for two teammates, then cried in the car park and drove home with the wipers on, though it wasn't raining.\n\nI once argued for a month against a feature that autoplayed trailers, lost, and then built it properly anyway. It did well. I still turn it off at home. My manager found out at a barbecue and laughed until he had to put his plate down.",
+   "summary": "Imke is a senior ML engineer with ten years in streaming, news and audio. They spoke clearly about leading homepage ranking at Lanternfish, including a two-tower retrieval migration and significant inference savings. Strong in Python, PyTorch, Spark and experiment design. Explains trade-offs well, is candid about past mistakes, and cares about evaluation. Recommend advancing to the technical system design round."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "B",
+   "B",
+   "A",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "D",
+   "B",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 9,
+  "persona": {
+   "resume": "Ilse Marchetti-Oduya, Senior QA Automation Engineer, Lisbon. Eleven years testing travel software, from booking engines to airline check-in. Currently at Farol Viagens, leading automation for a flight and rail search platform serving nine markets. Built a Playwright and TypeScript suite of 1,400 tests, cutting regression from three days to fifty minutes. Introduced contract testing with Pact across fourteen supplier integrations, reducing broken-fare incidents by 60 percent. Previously at Corvane Air Systems, automated kiosk and mobile check-in testing using Java, Selenium and Appium, and created a simulator for global distribution system responses. Began as a manual tester at hotel booking startup Nido. Skilled in Python, SQL, k6, Docker, GitHub Actions and Grafana. ISTQB Advanced certified. BSc Computer Science, University of Bologna. Speaks Italian, English and Portuguese.",
+   "backstory": "I still keep the boarding pass that made me a tester. It said I was landing in Porto eleven minutes before I took off, and I laughed so hard at the gate that a stranger moved seats. At Corvane I spent one February night in a closed terminal in Turin, feeding crumpled passports into a kiosk while a cleaner named Renzo timed me with his phone. We found the crash at four in the morning, and he got the first thank-you in my release notes. Not everything ended so well. In my third year I muted a flaky test before a long weekend, and it was the only one telling the truth. Two hundred families were charged twice for Sardinia. I answered support calls beside the agents until Tuesday, and I haven't muted anything since without writing my name next to it. My wife says I'm unbearable in restaurants because I read the menu for contradictions. On Sundays I repair old travel alarm clocks at the kitchen table, badly, with the radio on low. One of them runs backwards, and I've left it that way. When a junior tells me a bug is impossible, I bring that clock to work and put it on their desk.",
+   "summary": "Ilse is a senior QA automation engineer with eleven years in travel technology. She spoke clearly about building a 1,400-test Playwright suite at Farol Viagens and bringing contract testing to fourteen supplier integrations. Earlier work covers kiosk and mobile check-in automation with Selenium and Appium. Strong in TypeScript, Java and Python, candid about past mistakes, and well suited to a lead role."
+  },
+  "me": [
+   "D",
+   "C",
+   "C",
+   "C",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "C",
+   "C",
+   "B",
+   "D",
+   "B",
+   "A",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "C",
+   "B",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 10,
+  "persona": {
+   "resume": "Marisol Teague-Okafor, Senior Backend Engineer, Leeds, UK. Twelve years building payment and ledger systems. Staff Engineer, Quillbank (2020 to present): leads a six-person team running a double-entry ledger in Kotlin and PostgreSQL that handles 40 million postings daily. Cut end-of-day reconciliation from four hours to 22 minutes. Designed idempotent payout APIs adopted by nine internal teams. Senior Engineer, Farrow Pay (2017 to 2020): migrated card settlement from nightly batch jobs to Kafka streams and supported two successful PCI DSS audits. Backend Engineer, Copperline Insurance (2014 to 2017): built Java claims payment services and fraud rule integrations. Skills: Kotlin, Java, Go, PostgreSQL, Kafka, Terraform, AWS, observability, incident response. Education: BSc Mathematics, University of Hull, 2014. Mentors junior engineers and speaks at local meetups.",
+   "backstory": "I still balance my own household accounts on paper, in green ink, because my grandmother ran a market stall that way and never lost a penny. At Farrow Pay I once spent three days chasing a one-cent discrepancy that everyone begged me to write off. It turned out to be a rounding bug that would have hit eleven thousand merchants by the end of that quarter. I kept the printout, and it lives inside my copy of Middlemarch, which I have started five times and never finished.\n\nWhat I don't tell people is that I caused the worst outage at Copperline. I ran a migration against the wrong database on a Friday, then sat in the stairwell eating somebody else's birthday cake until my hands stopped shaking. My manager, Anselm, found me there, asked for a slice, and we restored everything by midnight. I now colour my production terminal a hideous orange.\n\nMost hard problems come loose when I'm swimming, badly, at the lido before work. I once shouted \"it's the timezone\" mid-length and frightened a retired postman, who now asks after my bugs every Tuesday. At home I talk designs through with a deaf greyhound called Biscuit. He has never disagreed with me, which is why I also ask my team.",
+   "summary": "Marisol is a strong senior backend candidate with twelve years in payments and insurance. She spoke clearly about leading Quillbank's ledger platform, reducing reconciliation to 22 minutes, and moving Farrow Pay's settlement onto Kafka. Deep Kotlin, PostgreSQL and AWS knowledge, with solid PCI DSS exposure. Communicates trade-offs well and enjoys mentoring. Recommend progressing to the system design interview with the platform team."
+  },
+  "me": [
+   "A",
+   "D",
+   "B",
+   "C",
+   "B",
+   "A",
+   "C",
+   "C"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "B"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "B",
+   "B",
+   "D",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 11,
+  "persona": {
+   "resume": "Marisol Okonkwo-Reyes, Senior Frontend Engineer, Columbus, Ohio. Thirteen years building retail storefronts and in-store software. Hearthline Home Goods, Staff Frontend Engineer, 2020 to present: lead a team of six on checkout and product pages using React, TypeScript and Next.js; cut mobile load time from 5.1 to 2.2 seconds; launched a shared component library used by four brands. Pennant Outdoor, Senior Frontend Engineer, 2016 to 2020: rebuilt search and filtering, raising conversion 8 percent; introduced accessibility testing with axe and screen readers. Bricker Shoes, Web Developer, 2013 to 2016: maintained storefront templates, promotional pages and store kiosk screens in JavaScript and Sass. Skills: React, TypeScript, GraphQL, CSS, Playwright, Storybook, performance profiling, A/B testing, WCAG compliance. Education: BS Information Systems, Ohio University, 2013.",
+   "backstory": "My first Black Friday at Bricker, I took the kiosks down in forty stores because I had hardcoded a date in the wrong time zone. A store manager in Dayton called my desk directly and talked me through what her customers were seeing while I fixed it. I still send her a card every December. Since then I can't trust a sale banner until I've changed my laptop clock and watched it expire myself.\n\nI do my best thinking in actual shops. My husband has stopped asking why I'm standing motionless in a hardware store; I'm usually watching somebody hunt for a price. The filter redesign at Pennant came from an afternoon spent behind a man comparing tent poles, though in the meeting I called it field research.\n\nI once argued for three weeks against a carousel, lost, built it beautifully, and then felt ashamed at how pleased I was when nobody clicked it. I told my lead that, and we've been friends ever since.\n\nAt home I repair old cash registers, badly. There's a 1950s National on the dining table that has been nearly finished since my daughter was in second grade. She's in sixth now, and she uses the drawer to store her Halloween candy, which she charges me for.",
+   "summary": "Marisol is a senior frontend engineer with 13 years in retail e-commerce. She spoke clearly about leading checkout and product page work at Hearthline, including a major mobile speed improvement and a component library shared by four brands. Strong in React, TypeScript, accessibility and testing. She explains tradeoffs well and mentors six engineers. Recommend advancing to the technical round, focusing on architecture."
+  },
+  "me": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "A",
+   "C",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 12,
+  "persona": {
+   "resume": "Marisol Achterberg, Senior Data Engineer, Milwaukee, Wisconsin. Fourteen years building data platforms for hospitals, insurers and public health agencies. Currently lead data engineer at Lakemont Health Network (2019 to present), running a Snowflake, dbt and Airflow platform that serves eleven hospitals. Replaced nightly HL7 batch loads with Kafka streaming, cutting bed-occupancy lag from nine hours to four minutes. Designed a patient-matching pipeline that reduced duplicate records by 38 percent. Previously data engineer at Corvane Benefits (2015 to 2019), migrating claims processing from Oracle to Spark on AWS. Began as an ETL developer at the Tri-County Immunization Registry (2012 to 2015), writing SQL and Informatica jobs. Skilled in Python, SQL, Scala, Terraform, FHIR, OMOP and HIPAA controls. BS Mathematics, Marquette University. Mentors two junior engineers.",
+   "backstory": "My mother was a night-shift ward clerk, and I learned to read from discarded admission forms, which is probably why a malformed date of birth still bothers me physically. At the registry, I once deleted a county's worth of flu shots on a Friday afternoon. I restored them by Sunday, told my boss Monday, and he handed me a doughnut and asked what I'd change. I've stolen that response for every junior who has broken something since.\n\nI draft hard pipelines in pencil on the back of piano scores, because I quit lessons at sixteen and never threw the music away. When a job runs long I go down to the hospital cafeteria and sit near the respiratory therapists, who complain more precisely than any ticket. One of them told me the occupancy board was fiction before noon, and that grumble became the streaming project.\n\nThe patient-matching work got personal. My aunt shared a name and birthday with a stranger, and for a year her chart listed an allergy she didn't have. I never mentioned that in the design review; I just refused to loosen the threshold, and people thought I was being stubborn. I was. I still keep her old wristband in my desk drawer, under the good stapler nobody is allowed to borrow.",
+   "summary": "Marisol is a senior data engineer with 14 years in healthcare data. She spoke clearly about moving hospital HL7 feeds from nightly batches to Kafka and about a patient-matching pipeline that cut duplicates by 38 percent. Strong in Python, SQL, Snowflake, dbt and Airflow, with solid FHIR and HIPAA knowledge. She also mentors juniors. Recommend advancing to a technical system design round."
+  },
+  "me": [
+   "B",
+   "C",
+   "B",
+   "C",
+   "D",
+   "A",
+   "C",
+   "B"
+  ],
+  "resume": [
+   "C",
+   "A",
+   "B",
+   "B",
+   "D",
+   "B",
+   "C",
+   "B"
+  ],
+  "briefed": [
+   "B",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "A",
+   "B"
+  ]
+ },
+ {
+  "i": 13,
+  "persona": {
+   "resume": "Imani Valtonen. Mobile Game Engineer, Tampere, Finland. Two years of experience building casual and puzzle games for iOS and Android. Gameplay Programmer, Lantern Moth Games, January 2025 to present. Build gameplay features in Unity and C# for Tidepool Tactics, a turn-based puzzle game. Wrote the level loading system using Addressables, reducing the initial download from 212 MB to 138 MB. Fixed memory crashes on Android devices with 3 GB of RAM. Added cloud saves with conflict handling and offline play. Work with two designers on level editor tools. Personal project: Pocket Ferry, a small Godot game released on itch.io. Education: BSc Computer Science, Tampere University, 2024. Skills: C#, Unity, Godot, Kotlin, basic Swift, Git, Android Profiler, Xcode Instruments. Languages: Finnish, English, Swahili.",
+   "backstory": "My desk drawer holds eleven terrible Android phones, and I know each by its flaws. The one with the cracked corner found our worst memory crash, during a tram ride, while I was pretending not to test at the weekend. I bought it from a man who apologised for selling it. In my first month I wiped the shared level database on a Friday afternoon. Our designer, Oskari, had a copy on a USB stick shaped like a carrot, and I still bring him cinnamon buns whenever that date comes around. Nobody else knows why. I talk through hard bugs in Swahili, because my grandmother taught me to argue in it and code deserves an argument. When a build fails late, I go down to the laundry room and fold whatever is there, including, once, a neighbour's entire wash. She left me a thank-you note and a jar of pickles. Pocket Ferry came from a summer I spent selling tickets on a lake boat, bored enough to memorise every passenger's excuse for being late. Forty-three people have finished it. One wrote to say she played it in a hospital waiting room, and I printed that email. It lives inside my passport, where I'm certain never to lose it.",
+   "summary": "Imani is a mobile game engineer with two years of Unity and C# experience at a small studio. They spoke clearly about cutting download size with Addressables, fixing crashes on low-memory Android phones, and building cloud saves. They also released a Godot game independently. Strong on gameplay and performance, lighter on native iOS. Recommended for a technical interview with the mobile team."
+  },
+  "me": [
+   "D",
+   "C",
+   "C",
+   "D",
+   "C",
+   "B",
+   "A",
+   "D"
+  ],
+  "resume": [
+   "D",
+   "B",
+   "C",
+   "B",
+   "D",
+   "A",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "D",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 14,
+  "persona": {
+   "resume": "Imre Castellanos-Boda. DevOps Engineer, Rotterdam. Three years of experience in logistics software. Palletier Freight Systems, DevOps Engineer, 2024 to present: run Kubernetes clusters supporting warehouse scanning and route planning across eleven depots. Moved 40 services from hand-maintained Jenkins jobs to GitLab CI, cutting median deploy time from 48 to 9 minutes. Wrote Terraform modules for AWS networking, RDS and SQS. Built Prometheus and Grafana alerting for delayed carrier EDI messages. Share a one-in-five on-call rotation. Havenlijn Logistics, Junior Systems Engineer, 2023 to 2024: maintained Linux servers, automated handheld scanner provisioning with Ansible, and documented recovery procedures. Education: BSc Computer Science, Rotterdam University of Applied Sciences, 2023. Skills: Kubernetes, Terraform, AWS, Ansible, Python, Bash, PostgreSQL, GitLab CI, Prometheus. Languages: Dutch, Hungarian, English.",
+   "backstory": "My first real outage was caused by a forklift. It clipped a cabinet in the Venlo depot, and I spent four hours blaming DNS before a night supervisor named Joke sent me a photo of the crushed switch. I still have that photo taped inside my kitchen cupboard, next to the tea. Since then I phone the warehouse floor before I open a terminal, which my teammates find old-fashioned.\n\nI don't sleep well during on-call weeks, so I bake rye bread at two in the morning and bring in whatever survives. Once I acknowledged a page with dough on my thumbs and silenced the wrong cluster for twenty minutes. I confessed in the postmortem, and somebody added a croissant emoji to the runbook. It is still there.\n\nMy grandfather drove trucks between Győr and Rotterdam, and I keep his paper logbooks. When a route planner produces something stupid, I check whether he ever drove it. Twice he had, and his notes about a low bridge were better than our data.\n\nI have never told my manager that I nearly quit in my first winter. I had written the letter. Then a driver thanked me for fixing his scanner, awkwardly, holding his hat, and I went back upstairs and deleted it.",
+   "summary": "Imre is a DevOps engineer with three years in logistics, currently supporting Kubernetes platforms across eleven depots. They clearly explained a migration of 40 services from Jenkins to GitLab CI and the resulting deployment gains. Strong with Terraform, AWS and Prometheus alerting, with solid Ansible experience. Communicates calmly about incidents and understands warehouse operations. Less exposure to multi-region architecture. Recommend proceeding to technical interview."
+  },
+  "me": [
+   "C",
+   "D",
+   "C",
+   "B",
+   "C",
+   "B",
+   "A",
+   "C"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "C"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "C"
+  ]
+ },
+ {
+  "i": 15,
+  "persona": {
+   "resume": "Marisol Tennant, Full Stack Engineer, Tucson, AZ. Four years of experience building web products for schools and adult learners. Software Engineer, Fernleaf Learning, 2024 to present. Lead developer on a gradebook used by 310 middle schools. Rebuilt the assignment editor in React and TypeScript, cutting save errors by 64 percent. Designed Django and PostgreSQL services that sync rosters nightly from district systems. Introduced accessibility testing with axe and manual screen reader checks. Junior Developer, Copper Street Tutoring, 2022 to 2024. Built scheduling and payment features in Vue and Node.js. Moved hosting from a single server to AWS containers, reducing monthly outages from five to one. Education: BS in Information Science, University of Arizona, 2022. Skills: TypeScript, React, Python, Django, PostgreSQL, Docker, AWS, Playwright.",
+   "backstory": "My mother drove a school bus, so I grew up knowing which teachers cried in the parking lot. I think about them whenever someone calls our gradebook users difficult. In my first month at Copper Street I charged a grandfather eleven times for one algebra session. I phoned him myself, shaking, and he spent half an hour telling me about his pigeons. I still send him a card in December. I write my hardest code before sunrise at the kitchen table, with the radio tuned to a Sonoran station whose host mispronounces every sponsor. If a bug beats me, I go outside and repair somebody's bicycle; the neighbors have learned to leave them by my gate. At Fernleaf I once sat in the back of a sixth grade classroom and watched a teacher keep her real grades on paper because our editor had eaten her comments twice. I didn't mention that I worked on it until lunch. Then I apologized, borrowed her notebook, and copied its layout almost exactly. That became the redesign everyone congratulates me for, and I tell people it was hers. I failed calculus once and never told my manager. The retake letter is folded inside my desk drawer, under the good pens.",
+   "summary": "Marisol is a full stack engineer with four years in education technology. They spoke clearly about rebuilding a gradebook editor in React and TypeScript, and about nightly roster syncing with Django and PostgreSQL. They also described moving a tutoring platform to AWS containers. Strong on accessibility and user research, with thoughtful answers on tradeoffs. Recommended for a technical round focused on system design."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "B",
+   "C",
+   "A",
+   "D",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "A",
+   "C",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "C",
+   "B",
+   "B",
+   "C",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 16,
+  "persona": {
+   "resume": "Ilse Marchetti-Oduya, Security Engineer, Telecom. Five years securing mobile core and signaling networks. Currently Security Engineer at Norvane Mobile (2023 to present): built a Go-based signaling firewall rule engine covering SS7 and Diameter, cut false positives by 41 percent, and led threat modeling for the 5G standalone core launch. Previously Associate Security Engineer at Kestrel Telecom (2021 to 2023): automated certificate rotation for 1,200 base stations, wrote Python fuzzers for GTP parsers, and reported nine vendor vulnerabilities through coordinated disclosure. Skills: Go, Python, C, Wireshark, Scapy, Kubernetes, Terraform, Suricata, Open5GS, 3GPP security specifications, PKI. Education: BSc Computer Engineering, University of Trieste, 2021. Certifications: OSCP, GICSP. Languages: Italian, English, conversational Yoruba. Speaker at a regional telecom security meetup, 2024, on roaming abuse detection.",
+   "backstory": "I still answer unknown numbers, which horrifies my colleagues. Scam callers fascinate me, and I once kept one talking for forty minutes while I made gnocchi, just to hear how the script changed when I pretended to be deaf in one ear. My grandmother lost her savings to a caller like that. I never mention it in interviews, though it is probably why I took the Kestrel job over a better paid one at a bank.\n\nMy worst night there was self-inflicted. I pushed a certificate batch with the wrong time zone and forty rural sites dropped off at two in the morning. A field technician named Baptiste drove through sleet to reset the last one by hand. I sent him a wheel of Montasio cheese, and he now texts me photos of every tower with a bird's nest on it.\n\nAt Norvane I am known for being quiet in meetings, but really I am drawing. My threat models begin as little castles in the margins, with moats where the firewalls go. My manager framed one. On Sundays I repair old rotary phones at the kitchen table, badly, with the radio on. Only three of them ring. My partner has asked me, kindly, to stop testing them before breakfast.",
+   "summary": "Ilse is a security engineer with five years in telecom, strongest in signaling protection and 5G core security. She clearly explained her Go-based firewall rule engine, a certificate automation project spanning 1,200 base stations, and her protocol fuzzing work. She was candid about an outage she caused and what changed afterward. Strong Python and Go; lighter on cloud security. Recommend advancing to technical interview."
+  },
+  "me": [
+   "A",
+   "C",
+   "C",
+   "D",
+   "B",
+   "D",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "C",
+   "B",
+   "C",
+   "B",
+   "B",
+   "D",
+   "A",
+   "B"
+  ],
+  "briefed": [
+   "A",
+   "D",
+   "C",
+   "D",
+   "B",
+   "B",
+   "A",
+   "C"
+  ]
+ },
+ {
+  "i": 17,
+  "persona": {
+   "resume": "Ilse Varga-Thorne, Embedded Software Engineer, Gothenburg. Six years building automotive control software in C and C++. Senior Embedded Engineer, Norrvik Drive Systems, 2023 to present: own the brake-blending module for an electric van platform on Infineon AURIX, developed to ASIL C under ISO 26262. Cut worst-case task execution time by 31 percent and led migration from a legacy scheduler to AUTOSAR Classic. Embedded Engineer, Halden Mobility, 2020 to 2023: wrote CAN FD and LIN drivers for seat and door controllers, built a UDS bootloader, and automated hardware-in-the-loop regression tests using Python and CANoe. Skills: C, C++, MISRA C, FreeRTOS, AUTOSAR, UDS, Lauterbach TRACE32, Git, Jenkins. Education: BSc Mechatronics, Lindholm Technical College, 2020. Languages: English, Swedish, Hungarian.",
+   "backstory": "My first winter at Halden, a door controller kept waking up at night and draining the test car's battery. I slept in the back seat with a logger on my chest until I caught it at 3:40, a LIN node answering a question nobody had asked. My manager still tells that story as dedication. Really, I had just broken up with someone and didn't want to go home.\n\nI keep the dead board from that car on my kitchen windowsill, next to the basil I keep killing. When I'm stuck, I explain the bug to my grandmother over the phone in Hungarian, which has no good word for watchdog, so I say the little dog that bites you if you fall asleep. She usually asks why I don't just stay awake.\n\nI once signed off a review I hadn't properly read, because it was Friday and I had choir. The mistake was caught on the bench, not on a road, but I felt sick for a week. Now I print safety-related diffs and read them on the tram with a green pen, and strangers assume I'm a teacher.\n\nI don't own a car. Colleagues find this hilarious. I tell them I know too much, but the truth is that I failed my driving test twice and stopped booking it.",
+   "summary": "Ilse is an embedded engineer with six years in automotive, strongest in C, AUTOSAR and CAN-based communication. She spoke clearly about her brake-blending work on AURIX, including timing optimisation and ISO 26262 processes, and described building a UDS bootloader and automated HIL tests in her previous role. Communicates well, gives credit to teammates, and wants more architecture responsibility. Recommend proceeding to technical interview."
+  },
+  "me": [
+   "B",
+   "C",
+   "A",
+   "D",
+   "B",
+   "B",
+   "A",
+   "A"
+  ],
+  "resume": [
+   "B",
+   "C",
+   "A",
+   "B",
+   "D",
+   "B",
+   "A",
+   "A"
+  ],
+  "briefed": [
+   "B",
+   "A",
+   "C",
+   "B",
+   "D",
+   "B",
+   "A",
+   "A"
+  ]
+ },
+ {
+  "i": 18,
+  "persona": {
+   "resume": "Ilse Marchetti-Oduya, Machine Learning Engineer, Rotterdam. Seven years building machine learning systems for broadcasters and publishers. Senior ML Engineer, Kanaal Noord Media, 2022 to present: lead the recommendation and archive search team of four; rebuilt homepage ranking with a two-tower retrieval model and gradient boosted reranker, raising completed views 11 percent; launched multilingual speech search across 90,000 hours of footage. ML Engineer, Pressgang Digital, 2019 to 2022: built article tagging, headline testing and churn models serving 2 million readers; cut inference costs 38 percent through distillation and batching. Skills: Python, PyTorch, SQL, Spark, Airflow, Kubernetes, FAISS, Whisper, feature stores, experiment design, model monitoring. Education: MSc Artificial Intelligence, University of Groningen, 2019. Languages: Dutch, English, Italian. Speaker at two regional data conferences on evaluating recommendations beyond clicks.",
+   "backstory": "I learned to distrust averages from my grandmother, who ran a cinema in Delfzijl and counted walkouts by hand in a green ledger. I still have it, and I open it whenever a dashboard looks too cheerful. In my second year at Pressgang, my tagging model labelled a mayor's obituary as light entertainment. Nobody outside noticed, but I drove to the office at midnight to fix it, then sat in the car park eating cold fries until I stopped shaking. Since then I read fifty raw predictions before any launch, aloud, usually to the cat. At Kanaal Noord I once spent three weeks chasing a drop in search quality that turned out to be one archivist, Bram, correcting dates nobody had told us were wrong. I bought him lunch and we now talk most Thursdays, mostly about ferries. I repair old radios badly. The kitchen one receives a single station, Danish, and I've grown fond of the weather presenter. I nearly quit in 2023, after a reorganisation, and wrote the letter on a train to Turin. My aunt read it, corrected the grammar, and asked who would look after the archive. I kept the letter. It's folded inside the ledger, next to a bad Tuesday in 1974.",
+   "summary": "Ilse is a senior ML engineer with seven years in media, strongest in recommendations, search and production deployment. She explained her homepage ranking rebuild and multilingual archive speech search clearly, including tradeoffs and measurement. Solid Python, PyTorch, Spark and Kubernetes. Leads a team of four and works well with editorial staff. Recommend a technical round focused on system design and experimentation."
+  },
+  "me": [
+   "B",
+   "D",
+   "C",
+   "C",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "D",
+   "C",
+   "B",
+   "C",
+   "B",
+   "C",
+   "B"
+  ],
+  "briefed": [
+   "A",
+   "D",
+   "B",
+   "B",
+   "C",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 19,
+  "persona": {
+   "resume": "Marisol Tenreiro, Senior QA Automation Engineer, Lisbon. Eight years testing travel and booking platforms. Currently at Farewell Lane, an online flight and rail agency, leading a team of four responsible for checkout, fare rules and refunds. Built a Playwright and TypeScript suite of 1,400 tests, cutting regression from three days to 50 minutes. Introduced contract testing with Pact across eleven supplier integrations, reducing production booking failures by 38 percent. Previously at Hostelry Cloud, a hotel channel manager, where I wrote Java and Selenium frameworks, REST Assured API tests and JMeter load scenarios for seasonal peaks. Started as a manual tester at a ferry ticketing company. Skilled in Python, SQL, Docker, GitHub Actions, Grafana and Amadeus and Sabre sandboxes. ISTQB Advanced certified. BSc Informatics, University of Coimbra. Speaks Portuguese, English and Spanish.",
+   "backstory": "My first real bug was at the ferry company, where a passenger born on 29 February couldn't buy a ticket to Madeira. He phoned every week until I fixed it, and he still sends me a card each leap year. Since then I've given my test users proper lives. There's a widow named Odete who always travels with a cello, and my team argues about what she would do.\n\nI don't enjoy flying, which I hid from my manager for two years. I take night trains instead and write test cases in a paper notebook, because the motion stops me overthinking. In Vigo I once left that notebook in a café, and the owner posted it back with a correction to my refund logic. He was right.\n\nThe worst night was a clock change in October. I had signed off the release, and we sold ninety seats on a train that had already left. I called some of those customers myself, from my kitchen floor, eating dry cereal. I still get up at two whenever the clocks move, even on holiday.\n\nMy sister thinks I'm difficult in restaurants because I ask what happens if they run out. At home I repair broken umbrellas I find on the street. Most only need one rivet, and I leave them at the tram stop.",
+   "summary": "Marisol is a senior QA automation engineer with eight years in travel technology. She spoke clearly about building a Playwright and TypeScript suite that cut regression from three days to under an hour, and about introducing Pact contract testing across supplier integrations. Strong on API testing, CI pipelines and booking domain knowledge. Leads four people, communicates calmly, and discussed past production incidents candidly. Recommend technical round."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "D",
+   "C",
+   "A",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "C",
+   "D",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "C",
+   "C",
+   "B",
+   "D",
+   "B",
+   "A",
+   "B"
+  ]
+ },
+ {
+  "i": 20,
+  "persona": {
+   "resume": "Ilse Marchetti-Oduya, Senior Backend Engineer, Rotterdam. Nine years building payment and ledger systems. Currently at Quillpay (2021 to present), leading a team of four that owns the double-entry ledger, written in Kotlin on PostgreSQL and Kafka, processing 3.1 million transactions daily. Designed idempotent payout processing that cut duplicate transfers from forty a month to zero. Migrated settlement from nightly batch to streaming, shortening merchant payout time from two days to four hours. Previously at Brightmoor Bank (2017 to 2021), built SEPA Instant integration in Java and Spring, plus reconciliation tooling used by thirty finance staff. Skills: Kotlin, Java, Go, PostgreSQL, Kafka, Kubernetes, Terraform, PCI DSS, ISO 20022. BSc Computer Science, Delft University of Technology, 2017. Languages: Dutch, Italian, English. Speaker, regional Kotlin meetup, 2023.",
+   "backstory": "My first production bug paid a florist in Utrecht eleven times. I phoned her myself because nobody else would, and she still sends me a card every spring. It's pinned above my desk, facing me, not visitors. Since then I can't merge anything touching money without going down to the canal and explaining the change aloud to whichever heron is there. My colleagues think I smoke.\n\nAt Brightmoor I spent three weeks hunting a one-cent mismatch that my manager had told me twice to drop. It turned out to be a rounding rule written by a man who had retired to Zeeland. I took the train, he made pea soup, and he drew the original logic on a napkin. I never told anyone how I solved it.\n\nI keep my own household accounts in a paper ledger, in green ink, because my grandmother ran her bakery that way and I trust her more than any app, including ours. I failed my driving test four times and stopped trying.\n\nLast winter, during a six-hour outage, I muted the call for a minute and cried in the stairwell, then came back and found the stuck partition. A junior had noticed. The next day he left a clementine on my keyboard, and neither of us has ever mentioned it.",
+   "summary": "Ilse is a senior backend engineer with nine years in payments and banking. She spoke clearly about leading Quillpay's ledger team, eliminating duplicate payouts through idempotent processing, and moving settlement from batch to streaming. Strong in Kotlin, PostgreSQL and Kafka, with solid SEPA Instant and compliance knowledge. Explains trade-offs well and takes ownership of incidents. Recommend advancing to the system design round."
+  },
+  "me": [
+   "B",
+   "D",
+   "B",
+   "C",
+   "B",
+   "A",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "D",
+   "B",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 21,
+  "persona": {
+   "resume": "Marisol Okonkwo-Reyes, Senior Frontend Engineer, Columbus, Ohio. Ten years building retail web experiences. Senior Frontend Engineer, Larkfield Home Goods, 2020 to present: lead a four-person storefront team; rebuilt product pages in React, TypeScript and Next.js, cutting largest contentful paint from 4.8 to 2.1 seconds; introduced an accessible component library used by six teams. Frontend Engineer, Pennant Outfitters, 2017 to 2020: delivered a redesigned checkout that raised mobile conversion 11 percent; built store pickup scheduling for 240 locations. Junior Web Developer, Tallgrass Shoes, 2016 to 2017: maintained promotional pages, size guides and email templates. Skills: React, TypeScript, Next.js, GraphQL, CSS, Playwright, Storybook, web performance, accessibility, experimentation. Education: BS Information Systems, Ohio University, 2016. Speaker, Midwest Frontend Meetup, 2023, on accessible product filtering.",
+   "backstory": "I sold shoes on commission before I ever wrote code for a shoe company, and I still picture one customer, a retired mail carrier with bad knees, whenever someone suggests hiding the width selector. At Pennant, I once broke the coupon field on the Friday before Labor Day. I found the bug from my cousin's wedding, crouched beside the coat rack with a laptop balanced on a box of centerpieces. My aunt still introduces me as the one who missed the cake. Since then I refuse to ship on Fridays, though I tell people it's a team policy. Most mornings I drive to work the long way because the short route passes my old apartment, and I'm not sentimental enough to enjoy that. I keep a paper notebook of every checkout that annoys me, including the one at my dentist. Last winter our newest developer deleted a shared stylesheet and went completely silent in chat. I called instead of typing, told the coupon story, and we fixed it together while my soup burned. I never mentioned the soup. What I rarely admit is that I rehearse demos aloud to my neighbor's elderly beagle, who I walk on Tuesdays. He falls asleep around the metrics slide, so I've started cutting it.",
+   "summary": "Marisol is a senior frontend engineer with ten years in retail e-commerce. She spoke clearly about rebuilding Larkfield's product pages in React and Next.js, halving load times, and about a Pennant checkout redesign that lifted mobile conversion. Strong on accessibility, design systems and testing. Leads four engineers and explains tradeoffs well. Backend exposure is limited. Recommend advancing to the technical round."
+  },
+  "me": [
+   "A",
+   "D",
+   "B",
+   "D",
+   "C",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "A",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 22,
+  "persona": {
+   "resume": "Marisol Okonkwo-Reyes, Senior Data Engineer, Milwaukee, WI. Eleven years building data platforms for hospitals and insurers. Senior Data Engineer, Larkfield Health Network, 2020 to present: lead a four-person team running claims and clinical pipelines for nine hospitals; migrated 340 legacy SSIS jobs to Airflow and dbt on Snowflake; cut nightly load time from seven hours to ninety minutes; built HL7 and FHIR ingestion with automated PHI masking. Data Engineer, Brightwater Benefits, 2016 to 2020: designed Spark eligibility matching across 6 million members; reduced duplicate records by 38 percent. ETL Developer, Tamarack Clinics, 2015 to 2016: maintained SQL Server warehouse and quality reporting. Skills: Python, SQL, Spark, Kafka, Airflow, dbt, Snowflake, AWS, Terraform, FHIR, HIPAA compliance. Education: BS Information Systems, University of Wisconsin-Milwaukee, 2015.",
+   "backstory": "My first production mistake sent a clinic's flu shot report out with every patient aged 126. A nurse named Dolores called, laughing so hard she could barely read me the numbers. I still keep her printout in my desk drawer, and I look at it before every big release. I grew up translating at my grandmother's appointments, so a wrong medication field never feels abstract to me. During the Snowflake migration I slept badly and started baking at four in the morning, mostly failed conchas, which I left on the night operators' desk. They began warning me about odd job failures before the alerts did. I talk through hard joins aloud to my deaf cat, Biscuit, who is a better listener than most architects. Once I spent three weeks defending a matching algorithm, then found that a junior analyst had disproved it in a spreadsheet comment I had skimmed past. I apologized in standup, and now I read comments first. I write my schema drafts in pencil on the backs of old bowling score sheets, because my father ran an alley and left me boxes of them. On Thursdays I still bowl there, badly, under his name. Nobody at work knows why I refuse meetings after four that day.",
+   "summary": "Marisol is a senior data engineer with eleven years in healthcare, currently leading four engineers at a nine-hospital network. She clearly explained migrating 340 SSIS jobs to Airflow, dbt and Snowflake, cutting nightly loads to ninety minutes. Strong in Python, SQL, Spark and FHIR ingestion, with solid HIPAA knowledge. Communicates well with clinical stakeholders. Recommend advancing to the technical system design round."
+  },
+  "me": [
+   "C",
+   "A",
+   "B",
+   "B",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "B",
+   "C",
+   "B",
+   "B",
+   "D",
+   "B",
+   "A",
+   "B"
+  ],
+  "briefed": [
+   "B",
+   "D",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 23,
+  "persona": {
+   "resume": "Maren Okonjo-Lind, Senior Mobile Game Engineer, Gothenburg. Twelve years building iOS and Android games in Unity, C#, Kotlin and Swift. Lead Client Engineer, Pocket Lantern Games, 2020 to present: lead a team of six on the puzzle adventure Tidekeeper, cut cold start from nine seconds to three, and rebuilt the save system to support offline play and cross-device sync. Senior Engineer, Brackish Studio, 2016 to 2020: shipped two live-service titles, wrote native billing plugins, and introduced automated device testing across forty handsets. Mobile Developer, Fern and Fuse, 2014 to 2016: ported three desktop games to touch devices and maintained shared input and rendering code. Skills: Unity, C#, Kotlin, Swift, shader optimisation, memory profiling, build pipelines, mentoring. BSc Computer Science, Chalmers University of Technology, 2014.",
+   "backstory": "I still keep the cracked Galaxy S5 that nearly ended my career. In 2015 I pushed a build that wiped save files on that one model, and a nine-year-old wrote to us about her lost dragon. I rebuilt it by hand from her drawings and mailed her a code. Nobody at the studio knew until her father thanked us publicly.\n\nI do my best debugging on the number 11 tram, riding out to Saltholmen and back with the laptop closed. My partner thinks I'm visiting my aunt. Sometimes I am, and she beats me at cribbage and asks when I'll get a proper job.\n\nAt Brackish I once argued for three weeks against a loot box timer, lost, then quietly wrote the kindest version of it I could. I'm still not sure whether that was a compromise or cowardice. I left within the year.\n\nI can't play my own games after launch. I tried with Tidekeeper, saw a lantern flicker one frame late, and was up until four fixing something no player had ever reported. These days I bake rye bread on release nights instead, because dough doesn't have a crash dashboard. The team has learned to judge how bad a launch was by how many loaves turn up on Monday.",
+   "summary": "Maren is a senior mobile game engineer with twelve years of experience across Unity, C#, Kotlin and Swift. They spoke clearly about leading six engineers on Tidekeeper, reducing cold start times and rebuilding its save system for offline play. Earlier work includes native billing plugins and automated device testing. Strong technical depth, thoughtful communicator, and well suited to lead client roles."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "D",
+   "C",
+   "A",
+   "A",
+   "A"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 24,
+  "persona": {
+   "resume": "Marisol Tennefoss, Senior DevOps Engineer, Rotterdam. Thirteen years building and running infrastructure for freight, warehousing and last-mile delivery. Currently at Kadelink Freight, leading a platform team of five that supports 140 services across three regions. Migrated the shipment tracking platform from virtual machines to Kubernetes, cutting deployment time from ninety minutes to eleven. Introduced Terraform modules and policy checks now used by nine product teams. Previously at Palletwise, automated edge server provisioning for 62 warehouses and reduced scanner outages by 70 percent. Began as a systems administrator at Noordhaven Shipping, maintaining Linux hosts and customs messaging gateways. Skills: AWS, Kubernetes, Terraform, Ansible, Go, Python, Kafka, PostgreSQL, Prometheus, Grafana, GitLab CI. Certified Kubernetes Administrator. BSc Computer Science, Bergen. Languages: English, Norwegian, Dutch, Spanish.",
+   "backstory": "I learned to respect forklifts before I learned to respect production. In my first warehouse job, a driver clipped the cabinet holding our only switch, and I spent the night on an upturned crate, splicing cable while he fed me licorice and apologized. We still exchange Christmas cards.\n\nI keep a paper notebook for outages because I type too fast when I'm scared. The worst page is from a November peak, when I expired a certificate I had personally promised to renew. Four hundred trucks sat at the gates. I told the whole company it was my fault before anyone asked, then went and cried in the label printer room, which is warm and smells of glue.\n\nMy partner thinks I'm restoring a small wooden boat. Mostly I sit in it with coffee and listen to harbor radio, guessing which containers are late. On Sundays I bake one terrible loaf, and my neighbor's hens get most of it.\n\nI once refused to automate a dispatcher's spreadsheet for eight months because Henk, who built it, was retiring in the spring. I said the ticket was blocked. It wasn't. On his last day he handed me the file on a floppy disk, laughing, and I realized he had known all along.",
+   "summary": "Marisol brings thirteen years of DevOps experience, all in logistics. She spoke clearly about leading a Kubernetes migration for a shipment tracking platform and automating edge provisioning across 62 warehouses. Strong in Terraform, AWS, Ansible and observability, with working Go and Python. She explains tradeoffs well and takes ownership of incidents. Recommended for a technical round focused on platform design and team leadership."
+  },
+  "me": [
+   "C",
+   "D",
+   "C",
+   "B",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "C"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 25,
+  "persona": {
+   "resume": "Marisela Okonkwo-Tran, Senior Full Stack Engineer, Tucson, Arizona. Fourteen years building education software for K-12 districts, community colleges and publishers. Currently lead engineer at Fernleaf Learning, responsible for a gradebook and assessment platform used by 410 schools. Rebuilt its offline exam mode with TypeScript, React and IndexedDB, cutting lost submissions by 96 percent. Previously at Quillbridge, migrated a PHP learning management system to Django and PostgreSQL without downtime during term. Earlier, developed rostering integrations at Copper Basin Community College using LTI, OneRoster and SAML. Skilled in Python, Node.js, GraphQL, Redis, AWS, Terraform, Playwright and WCAG accessibility auditing. Mentors four engineers and runs quarterly classroom observation visits. BS in Mathematics, University of New Mexico, 2012. Conversational Spanish and Vietnamese. Speaker, regional edtech accessibility meetup, 2023.",
+   "backstory": "I failed algebra twice before a substitute named Mr. Dell taught it to me with bus schedules, and I still sketch hard problems as routes on the backs of envelopes. My wife finds them in the laundry. At Quillbridge I once took down attendance for eleven schools at 8:05 in the morning, then answered the support phone myself because I couldn't stand hearing someone else apologize for me. One secretary, Loretta, kept me on the line for forty minutes and explained how her office really worked. I threw out half my roadmap that week. We still trade Christmas cards.\n\nI don't tell coworkers that I rehearse difficult code reviews aloud in my parked car, usually with a gas station burrito going cold on the dashboard. I got that way after making a junior developer cry in 2017 over a migration script. He was right about the script, too.\n\nMost Sundays I repair accordions, badly, in a shed that smells of beeswax and mouse. My grandfather left me three, and only one plays. When a release goes wrong I go out there and sort reeds until my jaw unclenches. Last spring I turned down a director job because it meant no more classroom visits. I told everyone it was the commute.",
+   "summary": "Marisela is a senior full stack engineer with 14 years in education technology. She spoke clearly about rebuilding an offline exam mode in React and TypeScript, and about moving a legacy PHP platform to Django during term. Strong on rostering integrations, accessibility and AWS. Mentors four engineers and prefers hands-on leadership. Recommend advancing to the technical panel, with a focus on system design."
+  },
+  "me": [
+   "A",
+   "D",
+   "B",
+   "D",
+   "B",
+   "B",
+   "C",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "B",
+   "B",
+   "B",
+   "B",
+   "C",
+   "B"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "C",
+   "B",
+   "C",
+   "B"
+  ]
+ },
+ {
+  "i": 26,
+  "persona": {
+   "resume": "Ilse Marrenga, Security Engineer, Telecom. Two years of experience securing mobile core and signaling infrastructure. Junior Security Engineer, Norrvik Mobile, January 2025 to present. Built Go filters that flag anomalous SS7 and Diameter messages across 14 roaming interconnects. Wrote Python tooling to audit 5G core network function configurations against 3GPP security specifications. Cut false positives in SIM swap fraud alerts by 38 percent through improved correlation rules. Joined the on-call rotation and led two incident reviews. Security Intern, Norrvik Mobile, summer 2024. Automated certificate expiry checks for 600 base station gateways. Education: BSc Computer Engineering, Tallgren Technical University, 2024. Skills: Go, Python, Wireshark, Suricata, Kubernetes, Linux, TLS, IPsec, Diameter, SIP, Splunk. Certification: CompTIA Security+. Languages: English, Dutch, conversational Swedish.",
+   "backstory": "My grandmother lost her savings to a caller who sounded like her bank, and I still keep the voicemail he left. I don't play it often. I played it the night before my interview at Norrvik, in the car, with the heater broken. My first month there, I blocked a roaming partner in test, except it wasn't test. Four hundred ferry passengers lost signal for eleven minutes. My lead, Oskar, brought me a cinnamon bun and made me write the incident review myself, and I've trusted him ever since. I think best while repairing accordions, which I buy broken from estate sales and rarely finish. One sits open on my kitchen table now, so I eat standing up. During the SIM swap project I got stuck for two weeks, then noticed the pattern while sorting reeds by pitch: the fraudsters always called stores just before closing. I phoned a shop clerk named Petra to check, and she talked for an hour about being shouted at. I put her advice in the design document. I haven't told my team that I'm frightened of phone calls. I rehearse them on paper, even for the dentist. On quiet on-call nights I read old maritime radio logs, because strangers being careful with each other calms me down.",
+   "summary": "Ilse is a security engineer with two years in telecom, focused on signaling protection and fraud detection. They clearly explained their Go filters for SS7 and Diameter traffic, a Python audit tool for 5G core configurations, and correlation rules that reduced false SIM swap alerts by 38 percent. Candid about an early outage. Strong protocol knowledge, still developing in architecture. Recommend technical round."
+  },
+  "me": [
+   "B",
+   "C",
+   "C",
+   "C",
+   "B",
+   "A",
+   "A",
+   "D"
+  ],
+  "resume": [
+   "C",
+   "C",
+   "C",
+   "C",
+   "B",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "A",
+   "C",
+   "C",
+   "C",
+   "B",
+   "B",
+   "C",
+   "A"
+  ]
+ },
+ {
+  "i": 27,
+  "persona": {
+   "resume": "Ilse Varga-Okafor, Embedded Software Engineer, Gothenburg, Sweden. Three years of experience developing automotive ECU firmware in C and C++. Embedded Software Engineer, Norrvik Drive Systems, 2023 to present: develop body control module software on Infineon AURIX and NXP S32K microcontrollers; implemented CAN FD and LIN communication for door and seat modules; reduced sleep-mode current from 1.9 mA to 0.4 mA; wrote UDS diagnostic services and supported ISO 26262 ASIL B unit verification. Firmware Intern, Halden Instruments, 2022: built a Python test bench for pressure sensor calibration. Education: BSc Mechatronics Engineering, Chalmers University of Technology, 2023. Skills: C, C++, Python, AUTOSAR Classic, FreeRTOS, CANoe, Lauterbach TRACE32, MISRA C, Git, Jenkins, oscilloscope debugging, requirements tracing in Polarion. Languages: English, Swedish, Hungarian.",
+   "backstory": "My first winter at Norrvik, I spent four nights in a freezing test car because a window kept opening by itself at minus eighteen. Everyone blamed my LIN driver, and I half believed them. It turned out to be condensation in a connector, which I found only because I'd dropped my glove and saw the frost. I still keep that connector in my coat pocket and turn it over during tense meetings. I never told my manager that I cried in the car on night three, then ate a whole bag of salted licorice and went back to the trace. My grandmother repaired radios in Szeged, and I write my debugging notes in Hungarian because it feels like talking to her. Colleagues think it's a secrecy thing. At home I'm restoring a 1987 Saab dashboard that isn't attached to any Saab; it sits on my kitchen table, and I eat dinner beside a glowing speedometer. Last spring I accidentally flashed a colleague's bench unit with my seat firmware, and his door module tried to recline. I confessed with cinnamon buns. Lately I've been turning down lead tasks, telling people I'm busy, when really I'm scared of losing the hours when it's just me and the oscilloscope.",
+   "summary": "Ilse is an embedded engineer with three years in automotive body electronics, working mainly in C on AURIX and S32K platforms. She spoke clearly about CAN FD, LIN and UDS diagnostics, and walked us through a project that cut sleep current substantially. Solid exposure to AUTOSAR and ISO 26262 verification. Limited leadership experience so far. Recommended for a technical interview with the team."
+  },
+  "me": [
+   "D",
+   "C",
+   "C",
+   "C",
+   "B",
+   "D",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "B",
+   "C",
+   "A",
+   "B",
+   "D",
+   "B",
+   "A",
+   "A"
+  ],
+  "briefed": [
+   "D",
+   "C",
+   "C",
+   "B",
+   "B",
+   "D",
+   "A",
+   "A"
+  ]
+ },
+ {
+  "i": 28,
+  "persona": {
+   "resume": "Imke Vasanthan, Machine Learning Engineer. Four years of experience building recommendation and content understanding systems for media companies. Currently at Larkspur Broadcasting, a regional streaming and news group, where I own the article and video recommendation service used by 2.3 million monthly readers. Replaced a nightly matrix factorization job with a two-tower retrieval model and a gradient boosted ranker, raising click-through by 11 percent and cutting serving cost by a third. Previously at Tidemark Audio, built podcast transcript segmentation and topic tagging with fine-tuned transformer models, and maintained the labeling pipeline with three editors. Skilled in Python, PyTorch, SQL, Airflow, Feast, Docker, and AWS. Comfortable designing A/B tests and explaining results to newsrooms. BSc in Statistics, University of Leeds. Speaks English, Tamil, and conversational German.",
+   "backstory": "The click-through number on my resume came after a launch I nearly ruined. For two days the new ranker pushed an obituary to the top of everyone's feed, because people kept opening it. The night editor, Rosalind, phoned me at home, very calm, and asked whether my computer was grieving. I wrote the freshness rule at my kitchen table with a pan of burnt lentils soaking beside me. I still ring her before any big release, and she still asks about the computer.\n\nI took this job partly because my father read the paper aloud at breakfast, skipping whatever he thought would upset us. I realised years later that he was my first recommender system, and a heavily biased one. I keep a paper notebook of predictions about my own experiments, sealed with tape until the results arrive. I am wrong about sixty percent of the time, which I have told exactly one colleague.\n\nAt Tidemark I listened to so many beekeeping podcasts while checking labels that I bought a hive. The bees left in August. I kept the empty box on the balcony, and it holds my spare cables now. On Thursdays I repair accordions badly with a retired tram driver named Osric, who believes I work in television and has asked me twice to fix his reception.",
+   "summary": "Imke is a machine learning engineer with four years in media, focused on recommendations and language models. They described replacing a legacy recommender with a two-tower and ranking setup, and spoke clearly about testing, cost, and a launch problem they fixed. Strong Python, PyTorch, and Airflow. Works well with editors. Less exposure to large-scale infrastructure. Recommend moving to technical interview."
+  },
+  "me": [
+   "A",
+   "D",
+   "C",
+   "C",
+   "B",
+   "B",
+   "A",
+   "B"
+  ],
+  "resume": [
+   "A",
+   "B",
+   "C",
+   "B",
+   "D",
+   "B",
+   "A",
+   "B"
+  ],
+  "briefed": [
+   "A",
+   "B",
+   "D",
+   "B",
+   "D",
+   "B",
+   "A",
+   "B"
+  ]
+ },
+ {
+  "i": 29,
+  "persona": {
+   "resume": "Ileana Dragomir-Kest, QA Automation Engineer, Lisbon. Five years testing travel booking software. Currently Senior QA Automation Engineer at Farlane Travel (2023 to present): own the Playwright and TypeScript suite covering flight search, seat selection and checkout; cut regression runs from 95 to 22 minutes through sharding and test data isolation; introduced Pact contract tests for six airline supplier integrations. Previously QA Engineer at Mareva Stays (2021 to 2023): built API tests in Python and pytest for hotel inventory and cancellation services; created a mock supplier server that simulated timeouts, stale rates and duplicate confirmations. Skills: Playwright, TypeScript, Python, pytest, Pact, k6, Postman, Docker, GitHub Actions, SQL, Grafana. BSc Computer Science, University of Coimbra, 2021. ISTQB Foundation certified. Languages: English, Portuguese, Romanian.",
+   "backstory": "The bug I'm proudest of finding came from my aunt. She called me furious because her hotel in Azores had charged her for a night that didn't exist, and I realised our code was counting the clock change as an extra day. I wrote the test on her kitchen table while she fried fish and narrated my typing to the neighbours.\n\nI don't tell colleagues that I'm scared of flying. I test seat maps all week, then take the night train to Madrid with a paper bag of cherries and a detective novel I've already read, because knowing the murderer calms me down. My manager found out when I turned up at an offsite eleven hours after everyone else, smelling of diesel.\n\nIn my first year I deleted a shared staging database at 4:50 on a Friday. Nobody noticed until Monday, and I spent the weekend rebuilding it from my own test fixtures, crying a little, eating cereal from a saucepan. I confessed anyway. Rui, who ran infrastructure, just handed me his old notebook of disasters and told me to add mine. I still have it. When a new tester breaks something badly, I leave it on their desk, open at my page, and go get coffee so they can read alone.",
+   "summary": "Ileana has five years in QA automation, all in travel. She spoke confidently about Playwright, TypeScript and Python, and explained clearly how she cut regression time from 95 to 22 minutes. Her strongest examples were contract testing for airline integrations and a mock supplier server for failure cases. Load testing experience seems lighter. Thoughtful communicator, honest about mistakes. Recommend a technical interview."
+  },
+  "me": [
+   "D",
+   "C",
+   "C",
+   "C",
+   "C",
+   "B",
+   "A",
+   "D"
+  ],
+  "resume": [
+   "A",
+   "C",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "briefed": [
+   "C",
+   "C",
+   "C",
+   "B",
+   "D",
+   "B",
+   "C",
+   "A"
+  ]
+ }
+]

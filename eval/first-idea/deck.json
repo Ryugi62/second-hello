@@ -1,0 +1,10 @@
+[
+{"id":"outage","q":"Production broke at night. What did you do first?","o":["Rolled back the last deploy","Read the logs line by line","Asked who had changed what","Tried to reproduce it locally"]},
+{"id":"disagree","q":"The last technical argument you lost was about","o":["Naming or structure","Adding a dependency","How much to test","When to ship"]},
+{"id":"learn","q":"The last hard thing you learned, you learned from","o":["Reading source code","A colleague at a whiteboard","Breaking a toy project","A book or a course"]},
+{"id":"regret","q":"The decision you would take back was","o":["Rewriting too early","Keeping something too long","Not writing it down","Saying yes to a deadline"]},
+{"id":"proud","q":"The work you are proudest of was","o":["Something I deleted","Something nobody noticed","Something a user thanked me for","Something that got faster"]},
+{"id":"stuck","q":"When you are stuck for an hour, you","o":["Go for a walk","Explain it to someone","Start over in an empty file","Keep going until it gives"]},
+{"id":"review","q":"The review comment that stung was about","o":["A bug I missed","A confusing name","Doing too much in one change","Missing tests"]},
+{"id":"onboard","q":"In your first week at the last job you","o":["Fixed a small bug","Sat in on calls","Fixed the setup docs","Broke something"]}
+]

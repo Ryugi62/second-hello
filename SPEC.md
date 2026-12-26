@@ -6,7 +6,7 @@ Help a five-person hiring team notice when the person in a later interview, or o
 ## 1. Success and non-goals
 - A first-time visitor can go through both sides of the demo alone, in 21 presses to the first result.
 - Works at 390 and 1280 px, in Chromium and WebKit, in dark and light, with a keyboard only.
-- Non-goals: rejecting people, storing candidate data, sending anything to a server, catching a stand-in who was told all six pictures.
+- Non-goals: rejecting people, storing candidate data, sending anything to a server, catching a stand-in who was told three or more pictures.
 
 ## 2. Words used in the code
 | Word | Meaning | Code |
@@ -30,7 +30,7 @@ Help a five-person hiring team notice when the person in a later interview, or o
 - AC5 Given picture three, when the browser goes back, then picture two shows and earlier answers are kept.
 - AC6 Given an erased run, when the browser goes forward into it, then the home page shows.
 - AC7 Given the stand-in demo, when the browser goes back, then the first result still shows the first deal.
-- AC8 Given the error-rate page, then every number comes from `askChance`.
+- AC8 Given the error-rate page, then every number comes from `askChance` or `toldChance`, and `toldChance` agrees with counting every guess.
 - AC9 The words fail, fake, fraud, score and suspicious appear on no page.
 - AC10 The tab title never names a dealt picture.
 - AC11 Given an empty or mistyped code, then the text stays, the reason shows under the field, and focus returns to it.
