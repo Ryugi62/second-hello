@@ -7,7 +7,7 @@ const GUESS = 1 / CHOICES, HALF = .5 + .5 / CHOICES; // chance of matching one p
 const rate = p => (askChance(p) * 100).toFixed(1) + '%';
 const MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const T=(s,i,cl='')=>`<div class="tile ${cl}" style="--tint:${PICTURES[s].tint}">${svg(s,i)}</div>`;
-const nav=()=>`<header class="top"><button class="logo" data-act="home">Second Hello</button><button class="tb" data-act="rates">Error rates</button><button class="tb" data-act="theme" aria-label="Switch light or dark">◐</button></header>`;
+const nav=()=>`<header class="top"><button class="logo" data-act="home">Second Hello</button><button class="tb" data-act="rates">Error rates</button><button class="tb" data-act="theme" aria-label="Switch light or dark"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg></button></header>`;
 const prog=S=>`<header class="top"><button class="tb x" data-act="${S.i?'back':'leave'}" aria-label="${S.i?'Back one picture':'Leave'}">${S.i?'←':'✕'}</button><div class="track" role="img" aria-label="Picture ${S.i+1} of 6">${[0,1,2,3,4,5].map(k=>`<i class="${k<=S.i?'on':''}"></i>`).join('')}</div><span class="sub sm">${S.i+1} of 6</span></header>`;
 const bare=()=>`<header class="top"><button class="tb x" data-act="leave" aria-label="Leave">✕</button></header>`;
 const demo=(S,t)=>S.demo?`<p class="demo"><b>Demo</b><span>${t}</span></p>`:'';
