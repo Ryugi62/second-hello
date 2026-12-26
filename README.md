@@ -4,6 +4,8 @@
 
 **Live demo:** https://ryugi62.github.io/second-hello/
 
+**Video (1:44, captions on screen, no sound):** https://ryugi62.github.io/second-hello/demo.mp4
+
 Built for [Hack the Halls](https://hackthehalls.devspot.app/). Challenge area: **live interview verification**. It doesn't detect face swaps, cloned voices or coaching. It checks one thing those tools miss: a real person sitting in for another. In October 2026 the [FBI warned](https://www.ic3.gov/PSA/2026/PSA261013) that North Korean IT workers pay people to do this.
 
 ## Try it
