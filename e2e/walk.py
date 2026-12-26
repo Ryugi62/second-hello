@@ -32,6 +32,7 @@ def walk(engine, name, width, height, theme):
     for i in range(6):
         p.locator('.pick label', has_text=seen[i]).click(); (look('r2-demo') if i == 0 else None); press('Finish' if i == 5 else 'Next')
     wait('Carry on'); look('result-demo'); assert '6 of 6' in p.inner_text('main')
+    heard = p.locator('main').aria_snapshot(); assert all(heard.count(n) >= 2 for n in seen), heard  # a screen reader gets both rows by name, phones too
     # stand-in, by keyboard; Back returns to the first result
     press('Now try it as a stand-in'); p.go_back(); wait('Carry on'); assert '6 of 6' in p.inner_text('main'); p.go_forward(); wait('Which one')
     for i in range(6): p.keyboard.press('1'); p.keyboard.press('Enter')
@@ -68,7 +69,8 @@ def walk(engine, name, width, height, theme):
     press('Done'); wait('Is this the same')
     # leaving half way, and skipping
     press('Start a first interview'); press('I’m OK with this'); p.once('dialog', lambda d: d.dismiss()); press('Leave'); assert 'Is this' not in h()
-    p.once('dialog', lambda d: d.accept()); press('Leave'); wait('Is this the same'); press('Start a first interview'); press('Skip this'); look('skip')
+    p.once('dialog', lambda d: d.accept()); press('Leave'); wait('Is this the same'); press('Start a first interview'); press('Skip this'); look('skip'); assert 'Another way' not in p.content()
+    press('I’ve stopped sharing. Show the note'); wait('Carry on as usual'); look('skip-note'); press('Done'); wait('Is this the same')
     late = [u for u in requests[loaded:] if not u.startswith(URL)]
     assert not errors and not late and not p.evaluate('__leaks'), (errors, late, p.evaluate('__leaks'))
     done.append(f'{name} {width} {theme}: ok, copy: {copied}'); b.close()

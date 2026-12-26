@@ -32,6 +32,16 @@ test('two outcomes, and a real result does not show which pictures', () => {
   const go = run(second(A), ...picks(A), 'result'); assert.match(html(go), /Carry on with the interview/); assert.ok(!html(go).includes('Your picks'));
   const ask = run(second(A), ...picks([3, 1, null, null, null, null]), 'result'); assert.match(html(ask), /Ask one more question first/); assert.match(html(ask), /2 of 6/);
 });
+test('skipping shows the candidate nothing meant for the interviewer until sharing stops', () => {
+  for (const s of [run(start(), 'r1', 'skip'), run(start(), 'r2', ['code', toCode(A)], 'skip')]) {
+    assert.match(html(s), /stop sharing your screen first/); assert.doesNotMatch(html(s), /Another way|ran the first interview/);
+    const n = act(s, 'skipNote'); assert.match(html(n), /Another way, if you still want one/); assert.ok(allowed(open(n.at, {})));
+  }
+});
+test('the demo result names every picture in words', () => {
+  const h = html(run(start(), 'demo', ['deal', A], ...next1, 'start2', ...picks(B))), [first, mine] = h.split('Your picks');
+  PICTURES.forEach((p, k) => { assert.ok(first.includes(p.items[A[k]][0])); assert.ok(mine.includes(p.items[B[k]][0]), p.items[B[k]][0]); });
+});
 test('a wrong code is refused', () => assert.equal(act(act(start(), 'r2'), 'code', 'AAAAA'), null));
 test('reload keeps the place; home erases the run', () => {
   const s = run(start(), 'r1', ['deal', A], 'next1');
@@ -56,7 +66,7 @@ test('every rate comes from the rule', () => {
 });
 const everyPage = () => {
   const out = [start()]; const add = (s, ...l) => { for (const x of l) { s = Array.isArray(x) ? act(s, ...x) : act(s, x); out.push(s); } return s; };
-  add(start(), 'rates'); add(start(), 'r1', 'skip'); add(start(), 'r1', ['deal', A], ...next1, 'showCode');
+  add(start(), 'rates'); add(start(), 'r1', 'skip', 'skipNote'); add(start(), 'r1', ['deal', A], ...next1, 'showCode');
   add(start(), 'demo', ['deal', A], ...next1, 'start2', ...picks(A), ['stand', B], ...picks(B)); add(second(A), ...picks(B), 'result'); add(second(A), ...picks(A), 'result');
   add(start(), 'demo', ['deal', A], ...next1, 'start2', ...picks(A), ['stand', B], ...picks(A)); add(start(), 'r2', ['code', toCode(A)]);
   return out;

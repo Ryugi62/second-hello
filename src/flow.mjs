@@ -4,8 +4,8 @@
 import { SETS, deal, fromCode } from './core.mjs';
 
 /** Pages the candidate can see. They must never hold the code or hint at the deal. */
-export const SHARED = ['consent', 'r1', 'gate1', 'ready', 'r2', 'gate2'];
-const FREE = ['home', 'rates', 'skip', 'enter'];
+export const SHARED = ['consent', 'r1', 'gate1', 'ready', 'r2', 'gate2', 'skip'];
+const FREE = ['home', 'rates', 'skip', 'skipNote', 'enter'];
 const blank = () => Array(SETS).fill(null);
 
 export const start = () => ({ at: { v: 'home', i: 0, run: 0, d: 0 }, runs: {} });
@@ -27,6 +27,7 @@ const ACTS = {
   r2: s => to(s, 'enter'),
   rates: s => to(s, 'rates'),
   skip: s => to(s, 'skip'),
+  skipNote: s => to(s, 'skipNote'),
   deal: (s, dealt = deal()) => to(edit(s, { dealt, picks: blank() }), 'r1'),
   next1: s => s.at.i < SETS - 1 ? to(s, 'r1', s.at.i + 1) : to(s, runOf(s).demo ? 'wait' : 'gate1'),
   showCode: s => to(s, 'code'),

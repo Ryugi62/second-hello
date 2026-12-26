@@ -32,7 +32,7 @@ const chosen = () => { const c = $('input[name=p]:checked'); return c ? +c.value
 const HERE = {
   home,
   back: () => history.back(),
-  leave: () => { if (['consent', 'ready', 'wait'].includes(state.at.v) || confirm('Leave now? You’ll have to start over.')) home(); },
+  leave: () => { if (['consent', 'ready', 'wait', 'skip'].includes(state.at.v) || confirm('Leave now? You’ll have to start over.')) home(); },
   next2: () => { const c = chosen(); if (c !== null) move('pick', c); },
   unsure: () => move('pick', null),
   theme: () => {
